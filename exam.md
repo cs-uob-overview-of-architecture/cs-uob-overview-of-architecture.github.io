@@ -16,7 +16,7 @@ Your grade for the unit will come from two exams. The first exam will be worth 4
 
 The first exam **worth 40% of the unit** will be held in week 6 on Tuesday October 27th at 1pm. For most students, this will be in MVB 2.11 (the same room as your weekly labs). Students with Alternative Exam Arrangements (AEAs) such as extra time will take the exam in a different venue, usually MVB 1.15, but will be emailed seperately by the school office to confirm this.
 
-The second exam **worth 60% of the unit** will be held in week 13 on Thursday December 17th at 1pm. Again, for most students this will be in MVB 2.11 (the same room as your weekly labs). Students with Alternative Exam Arrangements (AEAs) such as extra time will take the exam in a different venue, usually MVB 1.15, but will be emailed seperately by the school office to confirm this.
+The second exam **worth 60% of the unit** will be held in week 13 in Coombe Dingle at 9:15am. Again, for most students this will be in MVB 2.11 (the same room as your weekly labs). Students with Alternative Exam Arrangements (AEAs) such as extra time will take the exam in a different venue, usually MVB 1.15, but will be emailed seperately by the school office to confirm this.
 
 Both exams will run according to the University’s [exam regulations](https://www.bristol.ac.uk/students/your-studies/exams-assessments/rules/). In particular, this means:
 
