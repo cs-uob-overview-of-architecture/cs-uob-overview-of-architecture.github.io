@@ -46,3 +46,15 @@ The last bullet point of slide 6 starts "Jump to the return value" - this should
 ## Week 11 video 1
 
 The summary example on slide 14 has been corrected and adjusted - the method now uses the correct syntax as set out on slide 12, and I added a line with a free/Memory.deAlloc to give an example use of "this". Also changed the foo declaration code on the left both on slide 14 and slide 13 - the point is that objects in Jack are stored as pointers to that object's memory, so the corresponding C code should define a pointer as well.
+
+## Week 11 video 3
+
+In their infinite wisdom, Nisan and Schocken decided that the "that" segment shouldn't be allowed to point into the stack. This causes issues implementing the hack for fixing the memory leak with literals on the VM Emulator. In principle it's possible to get around this by finding security holes (e.g. setting pointer 1 = 0 is allowed, which lets you temporarily overwrite LCL, which lets you fake a function call). In practice the correct response to just throw away the restriction that "that" can't point into the stack, since it's pointless anyway - the Hack VM is only being used as an IR for compilation so avoiding programmer error is not a factor.
+
+More seriously on the same slide, in the modified grammar:
+
+⟨letStatement⟩ ::= ‘let’, identifier, \[‘\[’, ⟨expression⟩, ‘]’], ‘=’, ⟨expression⟩, ‘;’ \| string literal;
+
+should read
+
+⟨letStatement⟩ ::= ‘let’, identifier, \[‘\[’, ⟨expression⟩, ‘]’], ‘=’,  **(⟨expression⟩ \| string literal), ';';**
